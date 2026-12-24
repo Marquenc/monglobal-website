@@ -1,198 +1,22 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="mn">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>MonGlobal Certification LLC</title>
-
-<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
-
-<style>
-*{box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{margin:0;font-family:'Poppins',sans-serif;background:#f6f9fc;color:#102033}
-
-/* HEADER */
-header{
-  position:sticky;top:0;z-index:100;
-  background:white;padding:16px 8%;
-  display:flex;justify-content:space-between;align-items:center;
-  box-shadow:0 10px 30px rgba(0,0,0,.08)
-}
-.logo img{height:45px}
-
-/* NAV */
-nav a{margin-left:22px;text-decoration:none;color:#102033;font-weight:600}
-nav a:hover{color:#00a651}
-
-/* HERO */
-.hero{
-  min-height:90vh;
-  background:linear-gradient(120deg,rgba(5,26,68,.9),rgba(0,120,88,.65)),
-  url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab') center/cover;
-  color:white;display:flex;align-items:center;padding:90px 8%
-}
-.hero-content{max-width:800px}
-.hero h1{font-size:50px}
-.tag{letter-spacing:4px;color:#8fffc1;font-weight:bold}
-
-.btn{
-  display:inline-block;margin-top:25px;padding:15px 30px;
-  background:linear-gradient(135deg,#00a651,#0b3d91);
-  color:white;text-decoration:none;border-radius:40px
-}
-
-/* SECTION */
-.section{padding:80px 8%;text-align:center}
-.section h2{font-size:36px;color:#0b3d91}
-
-/* CARDS */
-.cards{
-  display:grid;
-  grid-template-columns:repeat(3,1fr);
-  gap:20px;margin-top:30px
-}
-.card{
-  background:white;padding:25px;border-radius:20px;
-  box-shadow:0 20px 40px rgba(0,0,0,.08)
-}
-.card i{font-size:30px;color:#00a651}
-.card h3{color:#0b3d91}
-.card p{color:#333}
-
-/* DARK */
-.dark{background:#071f45;color:white}
-.dark h2{color:white}
-.dark p{color:#d9e8ff}
-
-/* CONTACT */
-.contact-box{
-  display:grid;
-  grid-template-columns:1fr 1fr;
-  gap:30px;max-width:1000px;margin:auto;text-align:left
-}
-.contact-info,.form-box{
-  background:white;padding:30px;border-radius:20px
-}
-
-.info-item{display:flex;gap:10px;margin:10px 0}
-
-/* FORM */
-input,textarea,select{
-  width:100%;padding:12px;margin:8px 0;
-  border-radius:10px;border:1px solid #ddd
-}
-button{
-  width:100%;padding:12px;background:#00a651;
-  color:white;border:none;border-radius:10px
-}
-
-/* FOOTER */
-footer{
-  background:#071f45;color:white;text-align:center;padding:20px
-}
-
-/* MOBILE */
-@media(max-width:900px){
-  .cards{grid-template-columns:1fr}
-  .contact-box{grid-template-columns:1fr}
-}
-</style>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="МонГлобал Про Сертификэйшн ХХК — менежментийн тогтолцооны баталгаажуулалт, сургалт, тохирлын үнэлгээ."><meta name="theme-color" content="#082a46"><title>MGPC | МонГлобал Про Сертификэйшн</title><link rel="icon" href="assets/logo.webp"><link rel="stylesheet" href="style.css">
 </head>
-
 <body>
-
-<header>
-  <a href="#home" class="logo">
-    <img src="logo.jpg">
-  </a>
-  <nav>
-    <a href="#home">Нүүр</a>
-    <a href="#about">Бидний тухай</a>
-    <a href="#services">Үйлчилгээ</a>
-    <a href="#contact">Холбоо барих</a>
-  </nav>
+<header class="header">
+<div class="top"><div class="wrap top-inner"><span data-en="Independent assessment. Professional competence.">Хараат бус үнэлгээ. Мэргэжлийн чадамж.</span><div><a href="tel:+97699052651">+976 9905 2651</a><a href="mailto:monglobalpro.info@gmail.com">monglobalpro.info@gmail.com</a></div></div></div>
+<div class="wrap nav"><a class="brand" href="#home" aria-label="MGPC"><img src="assets/logo.webp" alt="Monglobal Pro Certification"></a><button id="menu" class="menu" aria-label="Цэс / Menu" aria-expanded="false">☰</button><nav id="nav"><a href="#about" data-en="About">Бидний тухай</a><a href="#services" data-en="Services">Үйлчилгээ</a><a href="#programs" data-en="Certification">Баталгаажуулалт</a><a href="audit/" data-en="Audit process">Аудитын үйл явц</a><a href="#team" data-en="Our team">Манай баг</a><a href="registry/" data-en="Verify">Гэрчилгээ шалгах</a><a href="news/" data-en="News &amp; training">Мэдээ, сургалт</a><a href="#contact" data-en="Contact">Холбоо барих</a></nav><div class="nav-actions"><div class="lang" aria-label="Language"><button id="mn" class="active" aria-pressed="true">MN</button><button id="en" aria-pressed="false">EN</button></div><a class="btn nav-cta" href="#request" data-en="Send inquiry">Хүсэлт илгээх</a></div></div>
 </header>
-
-<section id="home" class="hero">
-  <div class="hero-content">
-    <p class="tag">CERTIFICATION • AUDIT • TRAINING</p>
-    <h1>Олон улсын стандартын баталгаажуулалт</h1>
-    <a class="btn" href="#contact">Үйлчилгээ авах</a>
-  </div>
-</section>
-
-<section id="about" class="section">
-  <h2>Бидний тухай</h2>
-  <p>MonGlobal Certification LLC нь ISO стандарт, аудит, сургалтын чиглэлээр үйлчилгээ үзүүлдэг байгууллага юм.</p>
-
-  <div class="cards">
-    <div class="card"><i class="fa-solid fa-shield"></i><h3>Итгэлцэл</h3><p>Хараат бус үнэлгээ</p></div>
-    <div class="card"><i class="fa-solid fa-award"></i><h3>Чанар</h3><p>Олон улсын стандарт</p></div>
-    <div class="card"><i class="fa-solid fa-handshake"></i><h3>Туршлага</h3><p>Мэргэжлийн баг</p></div>
-  </div>
-</section>
-
-<section id="services" class="section dark">
-  <h2>Манай үйлчилгээ</h2>
-  <p>Баталгаажуулалт, аудит, сургалтын цогц үйлчилгээ</p>
-
-  <div class="cards">
-    <div class="card">
-      <i class="fa-solid fa-certificate"></i>
-      <h3>ISO баталгаажуулалт</h3>
-      <p>ISO стандартын баталгаажуулалт</p>
-    </div>
-
-    <div class="card">
-      <i class="fa-solid fa-chart-line"></i>
-      <h3>Аудит</h3>
-      <p>Дотоод болон гадаад аудит</p>
-    </div>
-
-    <div class="card">
-      <i class="fa-solid fa-chalkboard"></i>
-      <h3>Сургалт</h3>
-      <p>ISO сургалт</p>
-    </div>
-  </div>
-</section>
-
-<section id="contact" class="section">
-  <h2>Холбоо барих</h2>
-
-  <div class="contact-box">
-    <div class="contact-info">
-      <h3>MonGlobal Certification LLC</h3>
-      <div class="info-item">📞 99969723</div>
-      <div class="info-item">📧 monglobalpro.info@gmail.com</div>
-      <div class="info-item">📍 Улаанбаатар хот</div>
-      <div class="info-item">🕘 Даваа–Баасан 09:00–18:00</div>
-    </div>
-
-    <div class="form-box">
-      <form action="https://formspree.io/f/xlgaqyyp" method="POST">
-        <input type="text" name="name" placeholder="Нэр" required>
-        <input type="email" name="email" placeholder="Имэйл" required>
-        <input type="text" name="phone" placeholder="Утас">
-
-        <select name="service">
-          <option>ISO баталгаажуулалт</option>
-          <option>Аудит</option>
-          <option>Сургалт</option>
-        </select>
-
-        <textarea name="message" placeholder="Мессеж" required></textarea>
-        <button type="submit">Илгээх</button>
-      </form>
-    </div>
-  </div>
-</section>
-
-<footer>
-  © 2026 MonGlobal Certification LLC
-</footer>
-
-</body>
-</html>
+<main id="home">
+<section class="hero"><div class="wrap hero-grid"><div class="hero-copy"><div class="eyebrow light"><span></span>MONGLOBAL PRO CERTIFICATION</div><h1 data-en="Building trust. Creating value for sustainable development.">Итгэлцлийг бэхжүүлж,<br><em>тогтвортой хөгжлийн</em> үнэ цэнийг бүтээнэ.</h1><p data-en="Independent management system assessment, certification and professional training grounded in expertise and transparent processes.">Мэргэжлийн чадамж, хараат бус байдал, ил тод үйл явцад тулгуурласан менежментийн тогтолцооны үнэлгээ, баталгаажуулалт.</p><div class="hero-actions"><a class="btn primary" href="#programs" data-en="Explore certification">Баталгаажуулалт</a><a class="btn ghost" href="#about" data-en="Discover MGPC">Бидний тухай</a></div></div><div class="hero-visual"><div class="map-plate brand-plate"><img src="assets/logo.webp" alt="Monglobal Pro Certification" width="600" height="394"><div class="map-caption"><small data-en="International standards. Local expertise.">Олон улсын стандарт. Монгол мэргэжилтнүүд.</small></div></div></div></div></section>
+<section class="stats"><div class="wrap stat-grid"><div><b>31 <span data-en="years">жил</span></b><p data-en="Founder’s industry experience">Үүсгэн байгуулагчийн салбарын туршлага</p></div><div><b>15+</b><p data-en="Business and industry experts / auditors">Бизнес, үйлдвэрлэлийн эксперт / аудитор</p></div><div><b>10+</b><p data-en="Technical specialists">Техникийн шинжээч</p></div><div><b>10+</b><p data-en="Standardization and conformity assessment experts">Стандартчилал, тохирлын үнэлгээний эксперт</p></div></div></section>
+<section class="section" id="about"><div class="wrap about-grid"><div><div class="eyebrow"><span></span><span data-en="About MGPC">Бидний тухай</span></div><h2 data-en="Expertise that inspires trust.">Итгэлцлийг бий болгох мэргэжлийн чадамж.</h2><p class="intro" data-en="Founded in 2026, Monglobal Pro Certification LLC is a management system certification organization. We bring together experienced auditors, industry professionals and technical experts.">МонГлобал Про Сертификэйшн ХХК нь 2026 онд байгуулагдсан менежментийн тогтолцооны баталгаажуулалтын байгууллага. Бид стандартчилал, тохирлын үнэлгээ, үйлдвэрлэл, үйлчилгээний туршлагатай мэргэжилтнүүдийг нэгтгэсэн.</p><div class="mission"><h3 data-en="Our vision">Алсын хараа</h3><p data-en="To become a benchmark in certification through competent and independent assessment.">Мэргэшсэн, бие даасан үнэлгээгээр баталгаажуулалтын салбарын жишиг байгууллага болно.</p></div></div><div class="values"><div class="eyebrow"><span></span><span data-en="Our values">Үнэт зүйлс</span></div><div><h3 data-en="Respect">Хүндлэл</h3><p data-en="Respect all stakeholders.">Бүх талуудад хүндэтгэлтэй хандана.</p></div><div><h3 data-en="Competence">Чадамж</h3><p data-en="Certify through competent assessment.">Мэргэшсэн үнэлгээгээр баталгаажуулна.</p></div><div><h3 data-en="Trust">Итгэл</h3><p data-en="Value trust.">Итгэлцлийг эрхэмлэнэ.</p></div><div><h3 data-en="Responsibility">Хариуцлага</h3><p data-en="Stand out through accountability.">Хариуцлагаар ялгарна.</p></div></div></div></section>
+<section class="section muted" id="services"><div class="wrap"><div class="section-head"><div><div class="eyebrow"><span></span><span data-en="Our services">Үйл ажиллагааны чиглэл</span></div><h2 data-en="Professional services for your organization.">Танай байгууллагад зориулсан мэргэжлийн үйлчилгээ.</h2></div><p data-en="We focus on competent assessment and practical learning.">Чадамжтай үнэлгээ, мэргэжлийн мэдлэгт суурилсан үйлчилгээ.</p></div><div class="service-grid"><article><div class="service-icon">✓</div><h3 data-en="Management system certification">Менежментийн тогтолцооны баталгаажуулалт</h3><p data-en="Assessment programs based on international management system standards.">Олон улсын менежментийн тогтолцооны стандартын шаардлагад суурилсан үнэлгээний хөтөлбөрүүд.</p><a href="#programs" data-en="View programs">Хөтөлбөрүүд үзэх</a></article><article><div class="service-icon">◇</div><h3 data-en="Product and service certification">Бүтээгдэхүүн, үйлчилгээний баталгаажуулалт</h3><p data-en="Conformity assessment and information on certificates of conformity.">Тохирлын үнэлгээ, тохирлын гэрчилгээтэй холбоотой мэдээлэл.</p><a href="#request" data-interest="product" data-en="Ask for information">Мэдээлэл авах</a></article><article><div class="service-icon">▤</div><h3 data-en="Training and information">Сургалт, мэдээлэл</h3><p data-en="Standard requirements, internal auditor training, process management and improvement.">Стандартын шаардлага, дотоод аудитор бэлтгэх, процессын удирдлага ба сайжруулалт.</p><a href="#request" data-interest="training" data-en="Training inquiry">Сургалтын хүсэлт</a></article></div></div></section>
+<section class="section" id="programs"><div class="wrap"><div class="section-head"><div><div class="eyebrow"><span></span><span data-en="Certification programs">Баталгаажуулалтын хөтөлбөр</span></div><h2 data-en="International standards.">Олон улсын стандартууд.</h2></div><p data-en="Select a program to learn more or send an inquiry.">Хөтөлбөр сонгож дэлгэрэнгүй мэдээлэл авах, хүсэлт илгээх боломжтой.</p></div><div class="program-grid" id="program-list"></div><p class="notice" data-en="Program marks are taken from MGPC’s company profile, for illustration only. Their appearance does not constitute confirmation of accreditation or certification status.">Тэмдгүүд нь компанийн танилцуулгаас авсан хөтөлбөрийн дүрслэл бөгөөд итгэмжлэл авсан эсвэл байгууллагад гэрчилгээ олгосныг нотлохгүй.</p></div></section>
+<section class="section audit-promo"><div class="wrap audit-promo-inner"><div><div class="eyebrow"><span></span><span data-en="Certification audit process">Баталгаажуулалтын аудитын үйл явц</span></div><h2 data-en="From application to recertification.">Хүсэлтээс дахин баталгаажуулалт хүртэл.</h2><p data-en="Explore the three phases and decision points of the complete management system certification cycle.">Менежментийн тогтолцооны баталгаажуулалтын бүрэн мөчлөгийн гурван үе шат, шийдвэрийн дараалалтай танилцаарай.</p></div><a class="btn primary" href="audit/" data-en="Explore the audit process">Аудитын үйл явцыг үзэх</a></div></section><section class="section registry-banner"><div class="wrap registry-banner-inner"><div><div class="eyebrow"><span></span><span data-en="Certificate registry">Гэрчилгээний бүртгэл</span></div><h2 data-en="Check certificate information.">Гэрчилгээний мэдээллийг шалгах.</h2><p data-en="Search by certificate number or organization name. Only published records are displayed.">Гэрчилгээний дугаар, байгууллагын нэрээр хайна. Зөвхөн нийтэлсэн бүртгэл харагдана.</p></div><a class="btn primary" href="registry/" data-en="Open registry">Гэрчилгээ шалгах</a></div></section><section class="section navy"><div class="wrap"><div class="eyebrow light"><span></span><span data-en="Why MGPC?">Яагаад MGPC?</span></div><h2 data-en="Professional at every level.">Түвшин бүрд мэргэжлийн.</h2><div class="pro-grid"><article><span>Pro-level</span><h3>People</h3><p data-en="Competent experts, professional ethics and continuous development.">Мэдлэг, туршлагад суурилсан чадамжтай баг, мэргэжлийн ёс зүй, чадамжийн хөтөлбөр.</p></article><article><span>Pro-level</span><h3>Process</h3><p data-en="Effective assessment, responsiveness and transparent feedback.">Үр дүнтэй үнэлгээ, шуурхай байдал, эргэх холбоо бүхий нээлттэй процесс.</p></article><article><span>Pro-level</span><h3>System</h3><p data-en="A system grounded in international standard requirements.">Олон улсын стандартын шаардлагад суурилсан тогтолцоо.</p></article></div></div></section>
+<section class="section" id="team"><div class="wrap founder"><div class="portrait"><img src="assets/founder.webp" alt="Д. Чимгээ" loading="lazy"><div><b>31+</b><span data-en="years of industry experience">жилийн салбарын туршлага</span></div></div><div><div class="eyebrow"><span></span><span data-en="Founder">Үүсгэн байгуулагч</span></div><h2 data-en="D. Chimgee">Д. Чимгээ</h2><p class="subtitle" data-en="Industry expert · Trainer · Lead auditor">Салбарын эксперт · Сургагч багш · Тэргүүлэх аудитор</p><p class="intro" data-en="Over 30 years in conformity assessment and certification, including professional and leadership roles. Contributed to strengthening Mongolia’s national quality infrastructure and aligning systems with international practice.">Тохирлын үнэлгээ, баталгаажуулалтын салбарт мэргэжлийн болон удирдах түвшинд 30 гаруй жил ажилласан. Үндэсний чанарын дэд бүтцийг бэхжүүлэх, баталгаажуулалтын тогтолцоог олон улсын жишигт нийцүүлэхэд хувь нэмэр оруулсан.</p><ul class="check-list"><li data-en="Trainer and lead auditor in ISO 9001, ISO 45001, ISO 14001 and ISO 19011">ISO 9001, ISO 45001, ISO 14001, ISO 19011 стандартын сургагч багш, тэргүүлэх аудитор</li><li data-en="Member of the quality management standardization technical committee (TC02)">Чанарын менежментийн тогтолцооны стандартчиллын техникийн хороо (ТХ02)-ны гишүүн</li><li data-en="Experienced in ISO 17065 and ISO 17021-1">ISO 17065, ISO 17021-1 стандартын туршлагатай</li></ul></div></div></section>
+<section class="section muted" id="contact"><div class="wrap contact-grid"><div><div class="eyebrow"><span></span><span data-en="Contact us">Холбоо барих</span></div><h2 data-en="Let us discuss your next step.">Таны дараагийн алхмыг хамтдаа ярилцъя.</h2><p data-en="Contact us for certification, training and conformity assessment information.">Баталгаажуулалт, сургалт болон тохирлын үнэлгээний талаар бидэнтэй холбогдоорой.</p><div class="contact-links"><div><small data-en="Telephone">Утас</small><a href="tel:+97699052651">+976 9905 2651</a><a href="tel:+97699969723">+976 9996 9723</a></div><div><small data-en="Email">И-мэйл</small><a href="mailto:monglobalpro.info@gmail.com">monglobalpro.info@gmail.com</a></div><div><small data-en="Address">Хаяг</small><p data-en="Nüüdel Center, Room 4, 3rd khoroo, Bayanzürkh district, Ulaanbaatar">УБ хот, БЗД 3-р хороо, Нүүдэл төв 4 тоот</p><div class="office-map"><iframe title="MGPC компанийн байршил / MGPC office location" src="https://www.google.com/maps/embed?pb=!1m17!1m12!1m3!1d2673.8871488405157!2d106.941138!3d47.91922100000001!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m2!1m1!2zNDfCsDU1JzA5LjIiTiAxMDbCsDU2JzI4LjEiRQ!5e0!3m2!1smn!2smn!4v1798128287743!5m2!1smn!2smn" width="600" height="450" loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe><div class="office-map-actions"><a href="https://maps.app.goo.gl/3HdBXLi7im6r2jHc6" target="_blank" rel="noopener noreferrer" data-en="Open in Google Maps">Google Maps дээр нээх</a><a href="https://www.google.com/maps/dir/?api=1&amp;destination=47.919221%2C106.941138" target="_blank" rel="noopener noreferrer" data-en="Get directions">Чиглэл авах</a></div></div></div></div></div><form id="request"><h3 data-en="Send an inquiry">Хүсэлт илгээх</h3><label><span data-en="Organization / name">Байгууллага / нэр</span><input name="name" autocomplete="organization" required></label><label><span data-en="Email">И-мэйл</span><input type="email" name="email" autocomplete="email" required></label><label><span data-en="Service of interest">Сонирхож буй үйлчилгээ</span><select name="service" id="interest"><option value="general" data-en="General inquiry">Ерөнхий мэдээлэл</option><option value="ISO 9001">ISO 9001</option><option value="ISO 22000 / HACCP">ISO 22000 / HACCP</option><option value="ISO 14001">ISO 14001</option><option value="ISO 45001">ISO 45001</option><option value="ISO 50001">ISO 50001</option><option value="ISO 27001">ISO 27001</option><option value="product" data-en="Product and service certification">Бүтээгдэхүүн, үйлчилгээний баталгаажуулалт</option><option value="training" data-en="Training">Сургалт</option><option value="verification" data-en="Certificate information">Гэрчилгээний мэдээлэл</option></select></label><label><span data-en="Message">Нэмэлт мэдээлэл</span><textarea name="message" rows="4" required></textarea></label><button class="btn primary" type="submit" data-en="Open email draft">И-мэйлээр хүсэлт бэлтгэх</button><p class="form-note" data-en="Opens a prepared email in your email application. No information is submitted automatically.">Таны и-мэйл аппад хүсэлтийн ноорог нээгдэнэ. Мэдээлэл автоматаар илгээгдэхгүй.</p></form></div></section>
+</main><footer><div class="wrap footer-grid"><div><img src="assets/logo.webp" alt="MGPC"><p>Monglobal Pro Certification LLC</p></div><div><a href="#about" data-en="About us">Бидний тухай</a><a href="#programs" data-en="Certification programs">Баталгаажуулалт</a><a href="audit/" data-en="Audit process">Аудитын үйл явц</a><a href="news/" data-en="News &amp; training">Мэдээ, сургалт</a><a href="#contact" data-en="Contact">Холбоо барих</a></div><div><p data-en="Accreditation stage: this preview does not state that accreditation has been obtained.">Итгэмжлүүлэх үе шат: энэхүү хувилбар нь итгэмжлэл авсан гэж мэдэгдэхгүй.</p><small>© 2026 МонГлобал Про Сертификэйшн ХХК.</small><small data-en="All rights reserved.">Бүх эрх хуулиар хамгаалагдсан.</small><a class="admin-link" href="admin/" data-en="Administration">Админ хэсэг</a></div></div></footer>
+<dialog id="details"><button class="close" aria-label="Close">×</button><img id="detail-img" alt=""><div class="eyebrow">MGPC CERTIFICATION PROGRAM</div><h2 id="detail-title"></h2><p id="detail-desc"></p><a class="btn primary" id="detail-cta" href="#request" data-en="Request information">Мэдээлэл авах хүсэлт</a></dialog>
+<script src="app.js"></script></body></html>

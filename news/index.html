@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="MGPC компанийн мэдээ, сургалтын зар, шинэ мэдээлэл.">
+<meta name="theme-color" content="#082a46">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; connect-src 'self' https://fqtnrtcwayaeztzsukur.supabase.co; style-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'">
+<title>Мэдээ, сургалт | MGPC</title>
+<link rel="icon" href="../assets/logo.webp"><link rel="stylesheet" href="../portal.css"><link rel="stylesheet" href="news.css">
+</head>
+<body class="news-page">
+<header class="portal-nav"><div class="shell"><a href="../" aria-label="MGPC"><img src="../assets/logo.webp" alt="MGPC"></a><nav class="navlinks"><a href="../" data-en="Home">Нүүр</a><a href="../audit/" data-en="Audit process">Аудитын үйл явц</a><a href="../registry/" data-en="Verify certificate">Гэрчилгээ шалгах</a><a href="./" aria-current="page" data-en="News &amp; training">Мэдээ, сургалт</a><div class="lang" aria-label="Language"><button id="mn" aria-label="Монгол хэл">MN</button><button id="en" aria-label="English">EN</button></div></nav></div></header>
+<section class="hero news-hero"><div class="shell news-hero-inner"><div><div class="kicker">MONGLOBAL PRO CERTIFICATION</div><h1 data-en="News &amp; training">Мэдээ, сургалт</h1><p data-en="Company news, upcoming training and announcements.">Компанийн мэдээ, сургалтын зар, шинээр нийтэлсэн мэдээлэл.</p></div><div class="news-brand"><img src="../assets/logo.webp" alt="Monglobal Pro Certification"></div></div></section>
+<main class="shell news-main">
+<div class="news-toolbar"><div class="news-filters" role="group" aria-label="Ангилал / Category"><button type="button" data-filter="all" data-en="All" aria-pressed="true">Бүгд</button><button type="button" data-filter="news" data-en="News" aria-pressed="false">Мэдээ</button><button type="button" data-filter="training" data-en="Training" aria-pressed="false">Сургалт</button></div><input type="search" id="search" placeholder="Зар хайх…" aria-label="Зар хайх / Search announcements" autocomplete="off"></div>
+<p id="status" class="muted news-status" role="status"></p>
+<div id="posts" class="news-list"></div>
+<div id="retry-row" hidden><button class="btn secondary" id="retry" data-en="Try again">Дахин оролдох</button></div>
+</main>
+<footer class="footer"><div class="shell"><span>© 2026 MGPC · <span data-en="All rights reserved.">Бүх эрх хуулиар хамгаалагдсан.</span></span><a href="../" data-en="Back to MGPC">Үндсэн сайт</a></div></footer>
+<script src="../supabase-config.js"></script><script src="../registry-data.js"></script><script src="news.js"></script>
+</body></html>
